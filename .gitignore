@@ -1,0 +1,17 @@
+# 后端 Java/SpringBoot
+target/
+*.jar
+*.iml
+.idea/
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.env*
+
+# 数据库&本地配置
+backend/application.yml
+backend/application.properties
+
+# 系统文件
+.DS_Store
